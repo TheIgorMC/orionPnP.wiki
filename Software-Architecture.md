@@ -36,7 +36,7 @@ Each feeder runs a small, efficient firmware designed for responsive control and
 - Internal command queue
 - EEPROM-based address persistence
 
-Feeders typically use **AVR-based MCUs**, such as the ATmega328PB or ATmega32U4.
+Feeders' MCU of choice was the ATmega328PB for its good performance, low cost and 5V compatible logic levels.
 
 ---
 
@@ -46,13 +46,13 @@ The optional host (or “driver”) controller coordinates multiple feeders and 
 
 Responsibilities:
 
-- Manage up to two RS485 lines for feeders
-- Relay commands between Marlin and feeders (or OpenPnP)
+- Manage up to two RS485 lines for feeders + a dedicated line for programming
+- Relay commands between feeders and OpenPnP
 - Assign and confirm feeder addresses
 - Display status on an OLED screen
-- Provide a UI using a rotary encoder
+- Provide a UI on the screen, navigable using a rotary encoder
 
-The host is typically based on an **STM32F0/F1** or **ATmega32U4** board with native USB support.
+The host board rocks an STM32F072R8T6 MCU, chosen for the abundance of Serials and native USB integration.
 
 ---
 
@@ -71,12 +71,9 @@ The host is typically based on an **STM32F0/F1** or **ATmega32U4** board with na
 
 The software continues to evolve. The following features are planned for inclusion or documentation:
 
-- [ ] Full command and packet structure reference (OrionProtocol.h/.cpp)
+- [x] Full command and packet structure reference (OrionProtocol.h/.cpp)
 - [ ] Host-side programming workflow and hardware schematic
-- [ ] UART vs SoftwareSerial tradeoffs for host architecture
 - [ ] OLED screen modes for host idle, feed, and programming states
-- [ ] LED animation utility structure
-- [ ] Hooks for host-to-Marlin integration
 
 ---
 
