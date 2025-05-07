@@ -86,7 +86,7 @@ This section is under active development. The following features and guides are 
 
 ## Related Pages
 
-* [Hardware Overview](./Hardware-Overview)
+* [Hardware Details](./Hardware-Details)
 * [Build Your Own](./Build-Your-Own)
 * [Feeder Architecture](./Feeder-Design)
 * [Command Reference](./OrionProtocol)
