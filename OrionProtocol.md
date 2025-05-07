@@ -84,7 +84,6 @@ No ACK is sent for assignment — confirmation replaces it.
 
 ## See Also
 
-- [Software Overview](./Software-Overview)
-- [Feeder Implementation](./Feeder-Design)
-- [Host Logic](./Host-Overview)
+- [Software Architecture](./Software-Architecture)
+- [Feeder Design and specs](./Feeder-Design)
 
