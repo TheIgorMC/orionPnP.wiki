@@ -34,6 +34,14 @@ The entire CAD model is made in Fusion360, but the file is too big to upload her
 The repo's CAD folder can be found (here)[https://github.com/TheIgorMC/orionPnP/tree/main/CAD] and will be slowly populated with all the information needed.
 
 ---
+## 3D printing parts
+
+Parts are made to be the least support-intensive possible, while making them as printable as possible.
+Overhangs are reduced to a minimum and holes are made in a way that needs no support (if printed at 0.3mm layer height or less).
+Heatset inserts are needed and their entrance has a chamfer to ease insertion.
+Side printed holes have a "teardrop" shape where possible to reduce issues during printing.
+
+---
 
 ## Assembly Guidelines
 
