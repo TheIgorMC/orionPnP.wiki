@@ -1,99 +1,94 @@
-Sure, here’s a draft wiki page for documenting the software side of your project, styled to match your existing content:
-
----
-
 # Software Overview
 
-> **Disclaimer:** This documentation is part of an **ongoing development effort**. The software and protocols described here are functional but subject to active changes and tuning. Hardware and firmware integration is still evolving. Refer to the [Changelog](./Changelog) for the latest changes and compatibility notes.
+> **Disclaimer:** OrionPnP is a work in progress. This software documentation reflects the current state of development and may change as the system evolves. Features, implementation details, and firmware behavior are subject to revision. See the [Changelog](./Changelog) for recent updates.
 
 ---
 
 ## Overview
 
-This page covers the software architecture, firmware structure, and communication protocol used in the **OrionPnP** system. It includes both the mainboard firmware and the distributed control system for feeders via RS485.
+This page outlines the software architecture and firmware components that drive the OrionPnP system. It includes details on the custom mainboard firmware, communication protocol, and the distributed logic running on individual feeders and the host interface.
 
-The system is split into two key firmware domains:
+The software stack is split into two main domains:
 
-* A **custom build of Marlin** running on the mainboard
-* Lightweight firmware running on the **feeder and host microcontrollers**
+- A **custom Marlin build** running on the machine’s mainboard
+- Lightweight firmware running on the **feeder and host microcontrollers**
 
 ---
 
 ## Firmware Structure
 
-### Mainboard (Custom Marlin)
+### Mainboard (Custom Marlin Build)
 
-The OrionPnP mainboard runs a **modified version of Marlin**, adapted for pick-and-place operations:
+The OrionPnP mainboard uses a modified version of Marlin, adapted specifically for pick-and-place operation. Key additions include:
 
+- GPIO hooks for pressure sensor integration
+- Output control for solenoids, vacuum pump, and lighting
+- A minimal footprint — no extra features unless explicitly required
 
-* GPIO hooks to trigger pressure sensor readout
-
-* Controls for solenoids, pump and lights
-
-* No extra features if not needed
-
-Source modifications and build instructions will be documented separately.
+Marlin modifications and build instructions will be documented separately.
 
 ### Feeder Firmware
 
-Each feeder has a minimal firmware stack built around:
+Each feeder runs a small, efficient firmware designed for responsive control and high accuracy. Features include:
 
-* RS485-based communication
-* An internal state machine to queue and execute feed commands
-* Opto-interrupt-based step detection
-* Address persistence via EEPROM
+- RS485-based communication using a compact 9-byte protocol
+- Step-by-step tape advancement with optical sensor feedback
+- Internal command queue
+- EEPROM-based address persistence
 
-Feeder boards use **AVR-based MCUs** with firmware structured for high precision and low-latency responses.
+Feeders typically use **AVR-based MCUs**, such as the ATmega328PB or ATmega32U4.
 
 ---
 
 ## Host Firmware
 
-An intermediate host (or “driver”) may be used to:
+The optional host (or “driver”) controller coordinates multiple feeders and handles bus communication. It also provides a user interface for address assignment and diagnostics.
 
-* Interface with the feeders over RS485 (multiple lines supported)
-* Relay commands from Marlin or OpenPnP
-* Handle address assignment and diagnostics
-* Optionally display status via OLED and manage a rotary encoder interface
+Responsibilities:
 
-The host typically runs on an **STM32F0/F1 or ATmega32U4-based custom board**, using native USB for PC communication.
+- Manage up to two RS485 lines for feeders
+- Relay commands between Marlin and feeders (or OpenPnP)
+- Assign and confirm feeder addresses
+- Display status on an OLED screen
+- Provide a UI using a rotary encoder
+
+The host is typically based on an **STM32F0/F1** or **ATmega32U4** board with native USB support.
 
 ---
 
 ## Core Features
 
-* Fully asynchronous RS485 protocol with CRC-verified 9-byte packets
-* Address assignment via physical programming interface or host-driven broadcast
-* Feed motion tracking using optically triggered steps (2mm resolution)
-* Multi-command queueing on each feeder
-* Visual LED feedback and status monitoring via Neopixel strip
-* Optional support for “programming mode” via encoder + screen
+- Asynchronous RS485 protocol with CRC-verified, fixed-size packets
+- Hot-pluggable address assignment with physical programming interface
+- 2mm-resolution feed control via alternating opto-interrupters
+- Local command queue for each feeder (buffered execution)
+- LED feedback with configurable animations (idle, error, activity)
+- OLED-based UI for host status and address programming
 
 ---
 
 ## In Progress
 
-This section is under active development. The following features and guides are planned:
+The software continues to evolve. The following features are planned for inclusion or documentation:
 
-* [ ] Detailed command list and protocol structure (OrionProtocol.h/.cpp)
-* [ ] Host-side address programming flow and schematic
-* [ ] SoftwareSerial vs hardware UART tradeoffs for RS485
-* [ ] OLED screen modes for host status and programming
-* [ ] LED animation library breakdown
-* [ ] Integration hooks between feeders and Marlin
+- [ ] Full command and packet structure reference (OrionProtocol.h/.cpp)
+- [ ] Host-side programming workflow and hardware schematic
+- [ ] UART vs SoftwareSerial tradeoffs for host architecture
+- [ ] OLED screen modes for host idle, feed, and programming states
+- [ ] LED animation utility structure
+- [ ] Hooks for host-to-Marlin integration
 
 ---
 
 ## Related Pages
 
-* [Hardware Details](./Hardware-Details)
-* [Build Your Own](./Build-Your-Own)
-* [Feeder Architecture](./Feeder-Design)
-* [Command Reference](./OrionProtocol)
+- [Hardware Details](./Hardware-Details)
+- [Build Your Own](./Build-Your-Own)
+- [Feeder Design](./Feeder-Design)
+- [Command Reference](./OrionProtocol)
 
 ---
 
 ## Feedback
 
-If there’s a particular area you'd like us to prioritize — feeder flashing, debugging, host wiring — let us know.
-
+If there’s a feature or section you'd like us to prioritize — such as host firmware details, feeder debugging, or address assignment flow — let us know.
