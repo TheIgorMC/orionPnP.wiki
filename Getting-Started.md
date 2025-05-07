@@ -1,3 +1,8 @@
+> **Disclaimer:** OrionPnP is a **work in progress**. While most of the system is functional, some components and documentation are still under development. Use caution when assembling or powering the machine. Refer to the [Changelog](./Changelog) for updates.
+
+---
+
+## Overview
 
 Welcome to **OrionPnP**! This guide will walk you through the basic steps to get up and running with your pick-and-place machine. Whether you're building from scratch or just exploring the project, you're in the right place.
 
@@ -15,17 +20,11 @@ If you're interested in building your own OrionPnP machine, head over to the [**
 
 ---
 
-## Disclaimer
-
-> OrionPnP is still a **work in progress**. Documentation is improving daily, but some features may be incomplete or under testing. Use caution, and stay updated via the [Changelog](./Changelog).
-
----
-
 ## TODO – What This Page Will Include Soon
 
 This page is under construction. Below is a checklist of planned sections and guides that will be added:
 
-✅ To Be Added:
+### To Be Added:
 - [ ] **Hardware Pre-Power Checklist**
   - Visually inspect all solder joints and connectors
   - Verify all power rails with a multimeter (no-load)
@@ -36,29 +35,29 @@ This page is under construction. Below is a checklist of planned sections and gu
   - Verify voltage regulators output expected values
 - [ ] **Initial Firmware Upload**
   - Flash Marlin firmware to the mainboard
-  - Flash Feeder test firmware to feeder boards (if separate)
+  - Flash Feeder firmware to feeder boards and host (Only if using feeder expansion board)
 - [ ] **Motor/Axis Movement Check**
   - Move each axis a small distance manually
   - Check for mechanical binding or missed steps
 - [ ] **Endstop Verification**
   - Manually trigger endstops and check status via serial/host
-- [ ] **Feeder Communication Test**
+- [ ] **Feeder Communication Test** (Only if using feeder expansion board)
   - RS485 communication loopback and polling
   - Feed motion & feedback test from serial console
 - [ ] **Camera & Lighting Test**
   - Verify USB cameras are recognized by OpenPnP
   - Check LED ring illumination for nozzle and bottom views
 - [ ] **Calibration Routines**
-  - Bed leveling / Z offset
   - Nozzle camera alignment
   - Fiducial and part vision tuning in OpenPnP
+  - All the calibration from the OpenPnP software
 
 ---
 
-## 🧠 Need Help?
+## Need Help?
 
 Join the community or check out the [FAQ](./FAQ) for common issues and quick troubleshooting tips.
 
 ---
 
-Let us know what you need most, and we’ll prioritize that section!
+Let us know what you need most, and we’ll prioritize that section.
