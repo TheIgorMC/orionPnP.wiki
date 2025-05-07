@@ -14,70 +14,40 @@ Interested in building your own OrionPnP system? This page provides the essentia
 
 The OrionPnP system is composed of:
 
-- A **custom core machine** built around a modified 3D printer motion platform
-- A set of **modular tape feeders**, each addressable and hot-pluggable
+- A **custom core machine** built around a custom motion platform
 - A **mainboard** running a modified version of Marlin
+- A set of **modular tape feeders**, each addressable and hot-pluggable
 - Optional **host controller** to manage feeders and handle address programming
 
 ---
 
 ## Bill of Materials (BOM)
 
-### Core Machine
-
-- Frame: V-slot extrusion or Prusa-style motion platform
-- Stepper motors: NEMA17
-- Motion: GT2 belts, linear rods or rails
-- Controller: 32-bit Marlin-compatible board (e.g., SKR series)
-- Endstops, limit switches, and Z probes as required
-
-### Feeder Electronics
-
-- Microcontroller: ATmega328PB, ATmega32U4, or STM32F042
-- Motor Driver: DRV8833
-- Communication: MAX1487 RS485 transceiver
-- Sensors: 2x optical interrupters
-- Power: 12V input, onboard 3.3V regulation
-- Addressable LEDs (WS2812-compatible)
-
-### Host (Optional)
-
-- MCU: STM32F072 or ATmega32U4
-- OLED display (SPI, SSD1306 or ILI9341)
-- Rotary encoder with push button
-- Relay/MOSFET for 12V switching
-- Pogo-pin test/programming interface
+An always updated copy of the BOM can be downloaded by going on the CAD page [here](https://github.com/TheIgorMC/orionPnP/blob/main/CAD)
+A readme will also be added with the current BOM once finalized enough (i.e. after the manual is written).
 
 ---
 
 ## 3D Models and Drawings
 
-- Feeder frame (STLs for printing)
-- Mounting fixtures for rails or front bar
-- Programming jig/pogo interface holder
-- Cable management clips and PCB covers
-
-All models are parametric and designed in OpenSCAD/Fusion 360 (links coming soon).
+The entire CAD model is made in Fusion360, but the file is too big to upload here. The printable files, BOM and build guide will also be uploaded to (my printables account)[https://www.printables.com/@TheIgorMC] once all the files will be good enough for printing.
+The repo's CAD folder can be found (here)[https://github.com/TheIgorMC/orionPnP/tree/main/CAD] and will be slowly populated with all the information needed.
 
 ---
 
 ## Assembly Guidelines
 
-1. **Start with the frame**: Mount rails, belts, motors
-2. **Install mainboard**: Flash modified Marlin, configure motion axes
-3. **Wire the feeders**: Connect RS485, power, and mount each feeder
-4. **Power up the system**: Use current-limited bench supply for initial test
-5. **Run feeder self-test**: Check step detection, motor response, and LED feedback
-6. **Configure host (optional)**: Connect to USB, verify OLED/encoder
+An assembly guide will come *at some point* after the CAD will be finished. Stay tuned!
 
 ---
 
 ## Tools Needed
 
+- Basic tools (screwdrivers, pliers, wrench...)
 - Soldering iron and multimeter
-- JST or Dupont crimping tool
-- USB-TTL adapter (for initial MCU flashing if needed)
-- Oscilloscope or logic analyzer (optional for debugging)
+- JST or Dupont crimping tool for harness crimping
+- J-Link or compatible tool (like nRF devkits) for flashing the motherboard and the feeder host
+- USBAsp or compatible ICSP programmer for the Feeders' ATMega
 
 ---
 
