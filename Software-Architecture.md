@@ -4,7 +4,7 @@ Sure, here’s a draft wiki page for documenting the software side of your proje
 
 # Software Overview
 
-> **Disclaimer:** This documentation is part of an **ongoing development effort**. The software and protocols described here are functional but subject to active changes and tuning. Hardware and firmware integration is still evolving. Refer to the [[Changelog](https://chatgpt.com/g/g-p-675ffaa29f3481918085ce067d704dd8-progetti-programmazione/c/Changelog)](./Changelog) for the latest changes and compatibility notes.
+> **Disclaimer:** This documentation is part of an **ongoing development effort**. The software and protocols described here are functional but subject to active changes and tuning. Hardware and firmware integration is still evolving. Refer to the [Changelog](./Changelog) for the latest changes and compatibility notes.
 
 ---
 
