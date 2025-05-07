@@ -1,6 +1,11 @@
 # Orion Protocol Command Reference
 
-> **Disclaimer:** This protocol is under active development and may evolve. Always refer to the latest source files (`OrionProtocol.h`, `OrionProtocol.cpp`) for authoritative definitions.
+> **Disclaimer:** This protocol is under active development and may evolve. Always refer to the latest source files:
+>
+> - [`OrionProtocol.h`](../Feeder/OrionProtocol/OrionProtocol.h)
+> - [`OrionProtocol.cpp`](../Feeder/OrionProtocol/OrionProtocol.cpp)
+>
+> for authoritative definitions.
 
 ---
 
