@@ -30,8 +30,8 @@ A readme will also be added with the current BOM once finalized enough (i.e. aft
 
 ## 3D Models and Drawings
 
-The entire CAD model is made in Fusion360, but the file is too big to upload here. The printable files, BOM and build guide will also be uploaded to (my printables account)[https://www.printables.com/@TheIgorMC] once all the files will be good enough for printing.
-The repo's CAD folder can be found (here)[https://github.com/TheIgorMC/orionPnP/tree/main/CAD] and will be slowly populated with all the information needed.
+The entire CAD model is made in Fusion360, but the file is too big to upload here. The printable files, BOM and build guide will also be uploaded to [my printables account](https://www.printables.com/@TheIgorMC) once all the files will be good enough for printing.
+The repo's CAD folder with all the prepared files so far can be found [here](https://github.com/TheIgorMC/orionPnP/tree/main/CAD) and will be slowly populated with all the information needed.
 
 ---
 ## 3D printing parts
