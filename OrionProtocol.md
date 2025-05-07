@@ -2,7 +2,7 @@
 
 > **Disclaimer:** This protocol is under active development and may evolve. Always refer to the latest source files:
 >
-> - [`OrionProtocol.h`](../Feeder/OrionProtocol/OrionProtocol/)
+> - [`OrionProtocol.h`](../Feeder/OrionProtocol/)
 > - [`OrionProtocol.cpp`](../Feeder/OrionProtocol/OrionProtocol.cpp)
 >
 > for authoritative definitions.
