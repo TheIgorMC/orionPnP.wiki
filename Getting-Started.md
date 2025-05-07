@@ -1,10 +1,9 @@
-# Getting Started
 
 Welcome to **OrionPnP**! This guide will walk you through the basic steps to get up and running with your pick-and-place machine. Whether you're building from scratch or just exploring the project, you're in the right place.
 
 ---
 
-## 🚀 Thinking of Building One?
+## Thinking of Building One?
 
 If you're interested in building your own OrionPnP machine, head over to the [**Build Your Own**](./Build-Your-Own) page for:
 - Bill of Materials (BOM)
@@ -12,21 +11,21 @@ If you're interested in building your own OrionPnP machine, head over to the [**
 - Electronics information
 - Assembly guidance
 
-🧰 **Note:** While kits may become available in the future once the project gains traction, the OrionPnP is currently DIY-only.
+**Note:** While kits may become available in the future once the project gains traction, the OrionPnP is currently DIY-only.
 
 ---
 
-## ⚠️ Disclaimer
+## Disclaimer
 
 > OrionPnP is still a **work in progress**. Documentation is improving daily, but some features may be incomplete or under testing. Use caution, and stay updated via the [Changelog](./Changelog).
 
 ---
 
-## 📝 TODO – What This Page Will Include Soon
+## TODO – What This Page Will Include Soon
 
 This page is under construction. Below is a checklist of planned sections and guides that will be added:
 
-### ✅ To Be Added:
+✅ To Be Added:
 - [ ] **Hardware Pre-Power Checklist**
   - Visually inspect all solder joints and connectors
   - Verify all power rails with a multimeter (no-load)
