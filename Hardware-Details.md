@@ -12,8 +12,8 @@ The OrionPnP is a precision desktop pick-and-place machine designed for DIY asse
 
 ## Specifications
 
-- **Working area:** 290 × 350 mm
-- **Feeder support:** Up to 32 smart feeders per rail, with **two feeder banks supported** (64 total if using 8mm feeders)
+- **Working area:** 350 × 260 mm (with 32 feeders and "full" workplate. Y is reduced to 191mm if using both banks of feeders)
+- **Feeder support:** Up to 32 smart feeders per rail, with **two feeder banks supported** (64 total if using 8mm feeders) [Requires external host board]
 - **Frame:** Built from 2020 aluminum extrusion for rigidity and modding flexibility
 - **Drive system:** Belt-driven XY motion with shared Z and rotation per nozzle
 - **Motion control:** Powered by Marlin firmware and controlled through OpenPnP
@@ -27,7 +27,7 @@ The heart of the OrionPnP system is a **custom-designed mainboard** based on the
 - 6x Built-in **TMC2226 stepper drivers**
 - USB 3.0 hub for multiple onboard devices
 - Direct control of solenoids, pumps, and lighting
-- Sensors for toolhead pressure monitoring for component pick detection
+- Sensors for toolhead pressure monitoring for component pick detection [by default pressure is measured on the manifold, not on the nozzle]
 - Sensorless homing support and mechanical endstop compatibility
 - Expansion via USB board for modular smart feeders
 
