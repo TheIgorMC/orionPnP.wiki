@@ -12,7 +12,7 @@ The OrionPnP is a precision desktop pick-and-place machine designed for DIY asse
 
 ## Specifications
 
-- **Working area:** 350 × 260 mm (with 32 feeders and "full" workplate. Y is reduced to 191mm if using both banks of feeders)
+- **Working area:** 300 × 285 mm (with 32 feeders and "full" workplate. Y is reduced to 215mm if using both banks of feeders)
 - **Feeder support:** Up to 32 smart feeders per rail, with **two feeder banks supported** (64 total if using 8mm feeders) [Requires external host board]
 - **Frame:** Built from 2020 aluminum extrusion for rigidity and modding flexibility
 - **Drive system:** Belt-driven XY motion with shared Z and rotation per nozzle
