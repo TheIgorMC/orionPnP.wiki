@@ -38,33 +38,35 @@ The repo's CAD folder with all the prepared files so far can be found [here](htt
 
 Parts are made to be the least support-intensive possible, while making them as printable as possible.
 Overhangs are reduced to a minimum and holes are made in a way that needs no support (if printed at 0.3mm layer height or less).
-Heatset inserts are needed and their entrance has a chamfer to ease insertion.
-Side printed holes have a "teardrop" shape where possible to reduce issues during printing.
+Heatset inserts are needed and their entrance where possible has a chamfer to ease insertion.
+Side printed holes have a "teardrop" shape where possible to reduce issues during printing. This is not enforced in design so it will depend on the pieces and how critical they are.
 
 ---
 
 ## Assembly Guidelines
 
-An assembly guide will come *at some point* after the CAD will be finished. Stay tuned!
+> !!! THE MANUAL IS NOT YET COMPLETE !!!
+
+The manual is in active development, you will find it in the home folder of the repository. As of now we are in R01 (revision 1) and versioning is going on for tracking updates. 
 
 ---
 
 ## Tools Needed
 
-- Basic tools (screwdrivers, pliers, wrench...)
+- Basic tools (screwdrivers, pliers, wrench...). Ball head hex drivers are recommended as some screws will be hard to reach otherwise!
 - Soldering iron and multimeter
-- JST or Dupont crimping tool for harness crimping
+- JST or Dupont crimping tool for harness crimping. If you are not used to it, get extra terminals and get confident before starting this project!
 - J-Link or compatible tool (like nRF devkits) for flashing the motherboard and the feeder host
-- USBAsp or compatible ICSP programmer for the Feeders' ATMega
+- USBAsp or compatible ICSP programmer for the Feeders' ATMega. You might have to make an adapter for programming, work is ongoing for a universal adapter
 
 ---
 
 ## Things to Know
 
 - The system is designed to be **modular and serviceable**
-- Feeders can be added, removed, or reprogrammed without rebooting the host
+- Feeders can be added, removed, or reprogrammed without rebooting the host (ideally, at least)
 - All communication is deterministic, with no auto-discovery unless polled
-- No commercial kits are available yet — this is a fully DIY project
+- No commercial kits are available yet — this is a fully DIY project. Kits **may** come in the future, if demand is high enough
 
 ---
 
