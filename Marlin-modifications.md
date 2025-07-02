@@ -19,6 +19,14 @@ The OrionPnP project uses a custom configuration of the Marlin firmware to manag
 
 ---
 
+## Flashing
+
+To flash this variant of marlin head over to the [releases](https://github.com/TheIgorMC/orionPnP/releases), where you can download the most recent firmware for your machine. Firmware is divided in alpha, beta and public releases. Alpha and beta releases have tags assigned that state this, as in semantic versioning.
+Once you have your file, if the board is fresh you will need to use J-Flash to connect to the board. The parameters are as follows:
+[WIP]
+This is still the recommended way to flash, but a .bin file can be also found in the releases page, to flash with DFU mode enabled.
+
+
 ## Custom Features
 
 The following custom G-code commands were added to support OrionPnP-specific hardware:
