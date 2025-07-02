@@ -21,11 +21,11 @@ The software stack is split into two main domains:
 
 The OrionPnP mainboard uses a modified version of Marlin, adapted specifically for pick-and-place operation. Key additions include:
 
-- GPIO hooks for pressure sensor integration
+- Custom GCODE integration for retrieving crucial parameters
 - Output control for solenoids, vacuum pump, and lighting
 - A minimal footprint — no extra features unless explicitly required
 
-Marlin modifications and build instructions will be documented separately.
+For flashing instructions refer to [Marlin Modifications](.\Marlin-modifications)
 
 ### Feeder Firmware
 
