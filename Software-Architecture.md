@@ -25,7 +25,7 @@ The OrionPnP mainboard uses a modified version of Marlin, adapted specifically f
 - Output control for solenoids, vacuum pump, and lighting
 - A minimal footprint — no extra features unless explicitly required
 
-For flashing instructions refer to [Marlin Modifications](.\Marlin-modifications)
+For flashing instructions refer to [Marlin Modifications](./Marlin-modifications)
 
 ### Feeder Firmware
 
