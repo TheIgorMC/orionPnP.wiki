@@ -23,9 +23,9 @@ The OrionPnP mainboard uses a modified version of Marlin, adapted specifically f
 
 - Custom GCODE integration for retrieving crucial parameters
 - Output control for solenoids, vacuum pump, and lighting
-- A minimal footprint — no extra features unless explicitly required
+- A minimal footprint — no extra features unless explicitly required [On the CORE board, in development]
 
-For flashing instructions refer to [Marlin Modifications](./Marlin-modifications)
+For flashing instructions, refer to [Marlin Modifications](./Marlin-modifications)
 
 ### Feeder Firmware
 
@@ -36,7 +36,7 @@ Each feeder runs a small, efficient firmware designed for responsive control and
 - Internal command queue
 - EEPROM-based address persistence
 
-Feeders' MCU of choice was the ATmega328PB for its good performance, low cost and 5V compatible logic levels.
+The feeders' MCU of choice was the ATmega328PB for its good performance, low cost, and 5V-compatible logic levels.
 
 ---
 
@@ -46,24 +46,24 @@ The optional host (or “driver”) controller coordinates multiple feeders and 
 
 Responsibilities:
 
-- Manage up to two RS485 lines for feeders + a dedicated line for programming
+- Manage up to two RS485 lines for feeders
 - Relay commands between feeders and OpenPnP
 - Assign and confirm feeder addresses
 - Display status on an OLED screen
 - Provide a UI on the screen, navigable using a rotary encoder
 
-The host board rocks an STM32F072R8T6 MCU, chosen for the abundance of Serials and native USB integration.
+The host board rocks an STM32F072R8T6 MCU, chosen for the abundance of serial ports and native USB integration.
 
 ---
 
 ## Core Features
 
 - Asynchronous RS485 protocol with CRC-verified, fixed-size packets
-- Hot-pluggable address assignment with physical programming interface
-- 2mm-resolution feed control via alternating opto-interrupters
+- Hot-pluggable feeders with dynamic address assignment
+- High-resolution feed control with AS5600 magnetic encoder
 - Local command queue for each feeder (buffered execution)
 - LED feedback with configurable animations (idle, error, activity)
-- OLED-based UI for host status and address programming
+- OLED-based UI on host for status and diagnostics
 
 ---
 
@@ -72,8 +72,8 @@ The host board rocks an STM32F072R8T6 MCU, chosen for the abundance of Serials a
 The software continues to evolve. The following features are planned for inclusion or documentation:
 
 - [x] Full command and packet structure reference (OrionProtocol.h/.cpp)
-- [ ] Host-side programming workflow and hardware schematic
-- [ ] OLED screen modes for host idle, feed, and programming states
+- [ ] Host-side workflow and hardware schematic
+- [ ] OLED screen modes for host idle, feed, and fault states
 
 ---
 
