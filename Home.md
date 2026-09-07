@@ -25,7 +25,7 @@ The **orionPnP** project is still a work in progress, but it features:
 - Precision placement of components down to 0402.
 - Marlin as the motion software, and openPnP for running the jobs.
 - Solid hardware with a sturdy frame made of 2020 extrusions, allowing easy modding.
-- Support for up to 2 banks of feeders, each holding up to 32 feeders (8mm, for 12mm or wider the max. number decreases).
+- Support for up to 2 banks of feeders, each holding up to 28 feeders (8mm, for 12mm or wider feeders the max. number decreases).
 - Dual head for speeding up operation without hindering simplicity.
 - Budget-friendly build, with minimal waste of material and focusing on necessary components only.
 - An open-source platform for enthusiasts and professionals alike.
