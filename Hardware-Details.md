@@ -12,8 +12,8 @@ The OrionPnP is a precision desktop pick-and-place machine designed for DIY asse
 
 ## Specifications
 
-- **Working area:** 300 × 285 mm (with 32 feeders and "full" workplate. Y is reduced to 215mm if using both banks of feeders)
-- **Feeder support:** Up to 32 smart feeders per rail, with **two feeder banks supported** (64 total if using 8mm feeders) [Requires external host board]
+- **Working area:** 300 × 285 mm (with 28 feeders and "full" workplate. Y is reduced to 215mm if using both banks of feeders)
+- **Feeder support:** Up to 28 smart feeders per rail, with **two feeder banks supported** (56 total if using 8mm feeders) [Feeder support requires and external host board]
 - **Frame:** Built from 2020 aluminum extrusion for rigidity and modding flexibility
 - **Drive system:** Belt-driven XY motion with shared Z and rotation per nozzle
 - **Motion control:** Powered by Marlin firmware and controlled through OpenPnP
@@ -23,9 +23,10 @@ The OrionPnP is a precision desktop pick-and-place machine designed for DIY asse
 
 ## Electronics: The Core Board
 
-The heart of the OrionPnP system is a **custom-designed mainboard** based on the STM32F407ZGT6 microcontroller. Known internally as the **OrionPnP Core Board**, it integrates:
+> *NOTE: for the first validation, a SKR PRO 3D printer board is used instead to reduce cost, while keeping the same MCU*
+
+The heart of the OrionPnP system will be a **custom-designed mainboard** based on the STM32F407ZGT6 microcontroller. Known internally as the **OrionPnP Core Board**, it integrates:
 - 6x Built-in **TMC2226 stepper drivers**
-- USB 3.0 hub for multiple onboard devices
 - Direct control of solenoids, pumps, and lighting
 - Sensors for toolhead pressure monitoring for component pick detection [by default pressure is measured on the manifold, not on the nozzle]
 - Sensorless homing support and mechanical endstop compatibility
@@ -38,9 +39,9 @@ Details about the board layout, schematics, and firmware integration will be pub
 ## Future Upgrades
 
 The mechanical and electrical design is intentionally modular and forward-compatible with potential upgrades such as:
-- Conveyor systems for automated board loading
+- Conveyor systems for automated board loading and processing
 - Upward- or downward-facing **AOI (Automated Optical Inspection)** cameras
-- Tool changers or paste dispensers
+- Paste or glue dispensers
 
 The system is designed to grow with your needs, from prototyping to light production.
 
@@ -53,7 +54,6 @@ The system is designed to grow with your needs, from prototyping to light produc
 The design emphasizes **cost-efficiency** without sacrificing performance:
 - **Most PCB components** are sourced from **JLCPCB / LCSC**, enabling fast and affordable SMT manufacturing
 - The system uses **readily available parts** wherever possible to avoid sourcing bottlenecks
-- **Most hardware** is sourced from **JLCMC** to make it easier to get good pricing
 
 ### Quality Where It Matters
 
@@ -61,7 +61,7 @@ For mechanical and structural parts, we rely on **trusted AliExpress vendors** k
 - Reliable linear rails and bearings
 - Clean-cut belts and pulley systems
 
-Sourcing links and recommended stores are provided in the BOM and build guide.
+Sourcing links and recommended stores will be provided in the BOM and build guide.
 
 ---
 
