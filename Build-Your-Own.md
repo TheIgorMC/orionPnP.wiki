@@ -57,7 +57,7 @@ The manual is in active development, you will find it in the home folder of the 
 - Soldering iron and multimeter
 - JST or Dupont crimping tool for harness crimping. If you are not used to it, get extra terminals and get confident before starting this project!
 - J-Link or compatible tool (like nRF devkits) for flashing the motherboard and the feeder host
-- USBAsp or compatible ICSP programmer for the Feeders' ATMega. You might have to make an adapter for programming, work is ongoing for a universal adapter
+- USBAsp or compatible ICSP programmer for the Feeders' ATMega. You might have to make an adapter for programming, work is ongoing for a simple adapter PCB to ensure ease of use
 
 ---
 
