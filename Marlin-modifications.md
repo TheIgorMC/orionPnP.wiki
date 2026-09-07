@@ -15,7 +15,7 @@ The OrionPnP project uses a custom configuration of the Marlin firmware to manag
 - **Firmware:** [Marlin 2.1.2.5](https://github.com/MarlinFirmware/Marlin) (**Note:** No updates to Marlin base are expected once we reach stable FW! All updates will be ONLY to the OrionPnP firmware!)
 - **Mainboard Target:** STM32F407ZGT6 (custom board will be added later, SKR Pro V1.2 used for development)
 - **Interface:** USB serial connection to host PC running OpenPnP
-- **Programming:** Via J-Link or compatible flasher (as some nRF devkits are). Updates via DFU through USB.
+- **Programming:** First programming via J-Link or compatible flasher (as some nRF devkits are). Updates via DFU through USB.
 
 ---
 
